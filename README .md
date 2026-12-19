@@ -13,6 +13,7 @@ A cozy penguin cooking & winter baking game featuring **two playable versions** 
 
 <img width="956" height="400" alt="image" src="https://github.com/user-attachments/assets/af26ff83-00f9-4988-8f1b-5304dae6a005" />
 
+<img width="959" height="412" alt="image" src="https://github.com/user-attachments/assets/0b165cec-61ac-4411-884f-64cf2c57b021" />
 
 <img width="959" height="397" alt="image" src="https://github.com/user-attachments/assets/40e48965-853d-48e1-bb8f-b0565d63e699" />
 
