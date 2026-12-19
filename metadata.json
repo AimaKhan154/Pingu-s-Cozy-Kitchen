@@ -1,0 +1,6 @@
+{
+  "name": "Pingu's Cozy Kitchen",
+  "description": "A cozy penguin arcade cooking game where you assemble orders in the right sequence before time runs out.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
